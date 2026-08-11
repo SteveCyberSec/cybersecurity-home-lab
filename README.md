@@ -7,7 +7,7 @@ Hands-on cybersecurity lab for developing practical skills in Linux, networking,
 - Kali Linux
 - Ubuntu Server
 - VirtualBox
-- 12 GB RAM / 500 GB storage laptop
+- PC AND laptop
 - Personal network lab router
 
 ## Areas of Practice
